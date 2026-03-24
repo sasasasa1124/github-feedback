@@ -1,0 +1,48 @@
+{
+  "name": "@sasasasa1124/github-feedback",
+  "version": "0.1.0",
+  "description": "Floating GitHub issue feedback popup for Next.js apps — Markdown editor with image paste support",
+  "keywords": ["nextjs", "github", "issues", "feedback", "popup", "react"],
+  "author": "sasasasa1124",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sasasasa1124/github-feedback.git"
+  },
+  "homepage": "https://github.com/sasasasa1124/github-feedback#readme",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./handler": {
+      "import": "./dist/handler.mjs",
+      "require": "./dist/handler.js",
+      "types": "./dist/handler.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "lucide-react": ">=0.300.0",
+    "next": ">=14.0.0",
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "tsup": "^8",
+    "typescript": "^5"
+  }
+}
